@@ -123,7 +123,7 @@
       "name": "Vision Language Action (VLA) Model",
       "summary": "NEU & Funded by EmbodyX, Jan 2025 – Sept 2025",
       "highlights": [
-        "Proposed VOTE, a fine-tuning framework for parallel VLA action prediction, using an ensemble voting strategy over sampled actions to cut compute while improving success and generalization; adopted by Cisco and EmbodyX.",
+        "Proposed VOTE, a fine-tuning framework for parallel VLA action prediction, using an ensemble voting strategy over sampled actions to cut compute while improving success and generalization; adopted by EmbodyX.",
         "+20% average success over OpenVLA across four LIBERO suites, +7% over the state-of-the-art VLA model on SimplerEnv WidowX, and 39× faster action generation on NVIDIA Jetson Orin.",
         "Pretrained Llama3.2-1B into a VLM and fine-tuned it with VOTE, beating 7B OpenVLA by 16% average success across the four LIBERO suites."
       ],
