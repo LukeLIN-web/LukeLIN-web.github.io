@@ -134,6 +134,13 @@
   ],
   "publications": [
     {
+      "name": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "publisher": "Preprint (arXiv:2612.04896)",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2612.04896",
+      "summary": "Juyi Lin, Siyuan Ma, Yu Qi, Jingwu Luo, Xiaomeng Yang, Chence Yang, Sen Fang, Geng Yuan, Yanzhi Wang"
+    },
+    {
       "name": "LEAP: Learned Block-wise Evidence Retrieval for Long Audio-Video Perception",
       "publisher": "Preprint (arXiv:2609.39938)",
       "releaseDate": "2026",
@@ -181,6 +188,20 @@
       "releaseDate": "2025",
       "url": "https://arxiv.org/abs/2505.21817",
       "summary": "Xiaomeng Yang*, Lei Lu*, Qihui Fan, Changdi Yang, Juyi Lin, Yanzhi Wang, Xuan Zhang, Shangqian Gao (* equal contribution)"
+    },
+    {
+      "name": "PhyWorld: Physics-Faithful World Model for Video Generation",
+      "publisher": "Preprint (arXiv:2605.19242)",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2605.19242",
+      "summary": "Pu Zhao, Juyi Lin, Timothy Rupprecht, Arash Akbari, Chence Yang, Rahul Chowdhury, Elaheh Motamedi, Arman Akbari, and others"
+    },
+    {
+      "name": "Human Cognition in Machines: A Unified Perspective of World Models",
+      "publisher": "Preprint (arXiv:2604.16592)",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2604.16592",
+      "summary": "Timothy Rupprecht, Pu Zhao, Amir Taherin, Arash Akbari, Arman Akbari, Yumei He, Tooba Imtiaz, Sean Duffy, Juyi Lin, and others"
     },
     {
       "name": "Open-Source Acceleration of Stable-Diffusion.cpp Deployable on All Devices",
